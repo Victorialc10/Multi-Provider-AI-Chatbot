@@ -42,3 +42,8 @@ ai-fallback-chatbot/
 ├── .env.example
 ├── .gitignore
 └── README.md
+
+## Instalation
+
+```bash
+pip install -r requirements.txt
